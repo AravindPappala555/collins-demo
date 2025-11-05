@@ -1,0 +1,3 @@
+there are bugs in python file
+excel must be updated
+new document must be ready
